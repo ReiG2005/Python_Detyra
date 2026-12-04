@@ -1,8 +1,22 @@
-nr1 = 5
-nr2 = 3
-nr3 = 2
-shuma = nr1 + nr2 + nr3
-print(f"Numri i pare eshte: {nr1}")
-print(f"Numri i dyte eshte: {nr2}")
-print(f"Numri i tret eshte: {nr3}")
-print(f"Shuma e tre numrave eshte: {shuma}")
+def mbledhja(nr):
+    shuma = 0
+
+    while nr > 0:
+        shifra = nr % 10
+        shuma = shuma + shifra
+
+        print("Shifra eshte:", shifra)
+        print("Shuma aktuale eshte:", shuma)
+
+        nr = nr // 10
+
+    return shuma
+
+
+nr = 532
+
+print("Numri eshte:", nr)
+
+shuma = mbledhja(nr)
+
+print("Shuma perfundimtare eshte:", shuma)
